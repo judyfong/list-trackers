@@ -2,6 +2,7 @@
 
 ## SF Bay Area
 - [ ] Tcho chocolate
+- [ ] Bay Area Ridge Trail
 
 ### East Bay
 - [ ] Cafe Napolina. 1950 Grant St B Concord
